@@ -1,0 +1,1 @@
+Idea of the project is to provide ability of ranking students by average of the final scores. Professors/teachers can add final scores for their students, and every student can see own rating.
