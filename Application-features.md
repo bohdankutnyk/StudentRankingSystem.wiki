@@ -4,3 +4,4 @@
 4. Calculate students' rating
 5. Display students' rating and final scores
 6. Retrieve other information by request
+7. Sort or filter retrieved information somehow
